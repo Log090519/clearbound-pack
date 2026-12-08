@@ -1,0 +1,10 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/Clearbound-0.1.0+be750ff.jar"
+hash = "55a583d5576e0a1650189209aff91d4192ae02d2ff851b6f44f330010b033596"
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "fc02379728ddbbf8f806b7a51ffae1da32c7e80d5647b9d7a0f4a0638dc0253e"
+metafile = true
