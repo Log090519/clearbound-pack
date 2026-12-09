@@ -1,12 +1,12 @@
 name = "Clearbound"
 author = "log090519"
-version = "0.1.0+4444743"
+version = "0.1.0+b140d4e"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "63ff08434daf41ae19fa42b5cf8f8cb66162a6593bc8f52d25586cc0d41b1195"
+hash = "5953d3a356411b76e63187c7c76e51e5dcb7e4cc867a77a2e88c0571f73f95ee"
 
 [versions]
 minecraft = "26.4"
