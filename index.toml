@@ -1,8 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/Clearbound-0.1.0+2c6fc69.jar"
-hash = "ae1d8754fcbea831fd76ee320ea128fb47d9bc4927f0967e42264a84bc3474c2"
+file = "mods/Clearbound-0.1.0+357d123.jar"
+hash = "1097b328fe84bf1edd9298e70aa8e9db3820229fee580f3069a49e6f9b098c98"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
