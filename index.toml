@@ -1,15 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/Clearbound-0.1.0+1c31592.jar"
-hash = "d9198cd7fa7b1b739d908bfe97049e7114d19f45ee62d2599b7144f0e65fe59d"
+file = "mods/Clearbound-0.1.0+9f5315a.jar"
+hash = "5583b9605619d0f1de75fe95079c8f9c86e7e6b2f284015a493e7a575f11574e"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "91d5be808d2622b3b4c112443b9f16ebcd8a6fedb81d8767ecd3625880d4bc0a"
+hash = "070f88aae61e9128cb97c29c42950936168d151d04c56350e6fd0916c66eaf45"
 metafile = true
 
 [[files]]
 file = "mods/player-animation-library.pw.toml"
 hash = "1bfa5da2745d1d57d544f356c422fb6e8dddf6fb6fd5fa1b0395629d51116987"
+metafile = true
+
+[[files]]
+file = "mods/smooth-player-animations.pw.toml"
+hash = "8802499eb83f8c3d874254c3e2ae0f2dd13fc819a54940d96c14d209d4ddb469"
 metafile = true

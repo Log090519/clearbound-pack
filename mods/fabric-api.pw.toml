@@ -1,8 +1,8 @@
 name = "Fabric API"
-filename = "fabric-api-0.169.2+26.4.jar"
+filename = "fabric-api-0.169.4+26.3.jar"
 side = "both"
 
 [download]
-url = "https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.2+26.4/fabric-api-0.169.2+26.4.jar"
+url = "https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.4+26.3/fabric-api-0.169.4+26.3.jar"
 hash-format = "sha512"
-hash = "50d2cff72a6ddeae4c29bf627a5725b9215325f375af92d5f8ce6e2fe1a19be5f4b446e40fefb0271f48e16faab28b10cb1504e9c8d4dbf46273512089a27035"
+hash = "a6ac1670aedadd2abd16c50f96f9df762c4ad91755beadebac0e7f7b4fe000ddcb36b166825e10ba1b4049ec2547facc15320d03c7d8303768a7f2cf3af83f6f"
