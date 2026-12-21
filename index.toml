@@ -1,7 +1,7 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/Clearbound-0.1.0+9fd88a0.jar"
+file = "mods/Clearbound-0.1.0+84f2637.jar"
 hash = "5d09299ea617dc37a06eb045efdac940b2c9045717833b7b93a8221769aafab8"
 
 [[files]]
