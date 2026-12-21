@@ -1,12 +1,17 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/Clearbound-0.1.0+01dab19.jar"
-hash = "89aafd1c8a9d974ba0ba2649c295b80fc5714ffb44d892b1f588f7a257d9d657"
+file = "mods/Clearbound-0.1.0+a4a5d69.jar"
+hash = "c9a4a4bf1f62006e00b13e4cd2fb8b71ab029dc4ab625599070e11f9d86c90fe"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "070f88aae61e9128cb97c29c42950936168d151d04c56350e6fd0916c66eaf45"
+metafile = true
+
+[[files]]
+file = "mods/hold-my-items.pw.toml"
+hash = "98ffe45e55b22e98945b83e3b2d6c4457337a387cc2263a5511558c7ed66810a"
 metafile = true
 
 [[files]]

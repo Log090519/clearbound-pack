@@ -2,8 +2,9 @@
   "files": [
     "download/Clearbound.zip",
     "index.toml",
-    "mods/Clearbound-0.1.0+01dab19.jar",
+    "mods/Clearbound-0.1.0+a4a5d69.jar",
     "mods/fabric-api.pw.toml",
+    "mods/hold-my-items.pw.toml",
     "mods/player-animation-library.pw.toml",
     "mods/smooth-player-animations.pw.toml",
     "pack.toml"
